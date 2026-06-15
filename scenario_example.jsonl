@@ -1,0 +1,8 @@
+# scenario_example.jsonl
+# One JSON object per line. Replayed by: python3 inject_traffic.py --scenario scenario_example.jsonl --loop
+# Lines starting with # are ignored. Aliases: hex=icao, flight=callsign, alt=altitude, gs=speed, track=heading.
+{"icao":"AE1101","callsign":"VIPER01","lat":33.95,"lon":-84.55,"altitude":24000,"speed":420,"heading":135,"type":"military"}
+{"icao":"AE1102","callsign":"VIPER02","lat":33.98,"lon":-84.50,"altitude":24000,"speed":420,"heading":135,"type":"military"}
+{"icao":"A12345","callsign":"DAL1288","lat":33.40,"lon":-84.10,"altitude":31000,"speed":460,"heading":50,"type":"civilian"}
+{"icao":"A55512","callsign":"AAL732","lat":33.90,"lon":-83.80,"altitude":28000,"speed":440,"heading":250,"type":"civilian"}
+{"icao":"AEFFAA","callsign":"GHOST11","lat":34.10,"lon":-84.30,"altitude":18000,"speed":510,"heading":190,"type":"military"}
