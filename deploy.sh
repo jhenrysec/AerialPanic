@@ -28,7 +28,7 @@ ATC_LAT="${ATC_LAT:-33.5557}"            # Aiken, SC area
 ATC_LON="${ATC_LON:--81.7194}"
 ATC_ZOOM="${ATC_ZOOM:-11}"
 ATC_SITE="${ATC_SITE:-AIKEN, DONOVIA}"
-ATC_SIM="${ATC_SIM:-0}"                  # ambient sim aircraft (0 = injected only)
+ATC_SIM="${ATC_SIM:-20}"                  # ambient sim aircraft (0 = injected only)
 ATC_HTTP_PORT="${ATC_HTTP_PORT:-8888}"
 ATC_INJECT_PORT="${ATC_INJECT_PORT:-30001}"
 ATC_KILL_MEMORY="${ATC_KILL_MEMORY:-900}"
